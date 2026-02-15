@@ -1,0 +1,227 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://10.213.127.145:5002
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 129-814-573
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:41:09] "GET /health HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:42:08] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:44:14] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:45:30] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:45:30] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.5359, Prediction: 417.77
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:45:41] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.0326, Prediction: 185.91
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:45:43] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3315, Prediction: 241.52
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:45:44] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.7393, Prediction: 340.01
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:45:46] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.5825, Prediction: 435.22
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:45:48] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.7393, Prediction: 340.01
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:46:09] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:46:10] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.5359, Prediction: 417.77
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:46:13] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:46:15] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:47:09] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3315, Prediction: 241.52
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:47:18] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3315, Prediction: 241.52
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:47:50] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3315, Prediction: 241.52
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:47:52] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3315, Prediction: 241.52
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:47:54] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3315, Prediction: 241.52
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:47:56] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:50:12] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:50:12] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:50:42] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.3837, Prediction: 255.68
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:50:43] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:51:44] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:51:45] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:51:58] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.4069, Prediction: 154.79
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:52:47] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.4069, Prediction: 154.79
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:53:01] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:53:36] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.4181, Prediction: 3108.53
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:53:40] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 16:53:47] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:39:55] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:39:55] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:40:37] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:40:37] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:41:09] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:41:09] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:41:19] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:41:22] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:46:36] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:46:37] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:47:53] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:47:53] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:49:05] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:54:20] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:54:20] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:54:27] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:55:22] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8920, Prediction: 198.76
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 17:55:29] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:02:50] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:02:51] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:03:01] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:03:20] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:03:21] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:06:47] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:06:47] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:06:51] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:02] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:03] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:04] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:05] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:06] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:09] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.4181, Prediction: 3108.53
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:10] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.4181, Prediction: 3108.53
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:12] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.4181, Prediction: 3108.53
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:12] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.4181, Prediction: 3108.53
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:17] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:07:38] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:08:48] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:08:48] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:08:58] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:08:59] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:09:06] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:10:35] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:10:35] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:00] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:00] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:04] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:05] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.0775, Prediction: 1389.92
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:23] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.0000, Prediction: 1625.37
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:25] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.7153, Prediction: 916.72
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:26] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.4181, Prediction: 3108.53
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:27] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:16:28] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:17:50] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:17:57] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:17:58] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:18:01] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:18:14] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:26:45] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:26:45] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:26:51] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:28:01] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:28:01] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:28:07] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:32:21] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:32:22] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:32:26] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:33:04] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:33:04] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:33:08] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:34:29] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:34:29] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:35:08] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.6936, Prediction: 1391.78
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:35:08] "POST /predict HTTP/1.1" 200 -
+INFO:model:Model trained. Score: 0.8830, Prediction: 20.30
+INFO:werkzeug:127.0.0.1 - - [06/Feb/2026 18:35:14] "POST /predict HTTP/1.1" 200 -
+/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
